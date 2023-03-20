@@ -37,8 +37,8 @@ This Yelp clone is a website that allows users to search for restaurants, views 
 
 ## User Stories
 * As an unregistered User, I want to be able to signup and make a new account by filling out form.
-* * While on /signup page:
-* * * I will be able to enter my name, email, password into form.
-* * * I would like to be logged in upon successful completion of form.
-* *  Invalid data on signup form
-* * * I would like to be informed of my errors on form and allowed to try again.
++ While on /signup page:
+- I will be able to enter my name, email, password into form.
+- I would like to be logged in upon successful completion of form.
++ Invalid data on signup form
+- I would like to be informed of my errors on form and allowed to try again.
