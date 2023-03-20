@@ -87,4 +87,42 @@ As Owner and logged in User, I want to be able to remove my location from this s
 - This can be done from the edit page or user management page (bonus).
 
 
+## Ratings/Reviews
+### Post a Review/Rating
+While logged in, User will be able to leave review/rating on restaurant/:id page
+- User can enter review and rating along with optional images for location
+- User can submit this information and have it displayed in real time.
+
+### Edit a Review and Rating
+While logged in, User can change or add to their past reviews/ratings
+- While on restaurant/:id page i can edit my review and rating through form page or modal
+- Upon successful submission of form everybody will be able to see my changes
+
+### Delete a Review
+While logged in, User can remove their past reviews/ratings on any location
+- User can perform delete action on /restaurant/:id page or (bonus) user management page
+- Review will no longer be displayed to any user and locations rating will reflect change
+
+## Search and Filters
+### Search for Restaurants
+Any User can use search bar to find locations by name, price range, rating, and category.
+- Search bar will be located at center of NavBar
+- /search page will display results of search and user is redirected their upon successful search
+
+### Filtered Search
+While on /search, User can manually filter search results.
+- User can change filters to match name, price range, rating, and category
+
+## Pictures - CRD
+While Logged in, User will be able to post pictures to locations or reviews
+- User can upload while on /restaurant/:id page
+- Upon success, users will see image displayed with relevant reviews and ratings
+
+Any user will be able to view images uploaded by other when viewing /restaurant/:id page
+- User will be able to collect better understanding of restaurant
+
+While logged in, User can remove any of their images related to reviews or restaurants.
+- Upon successful removal, image will no longer be seen by any user.
+
+
 
