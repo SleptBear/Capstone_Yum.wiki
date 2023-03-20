@@ -127,4 +127,18 @@ While logged in, User can remove any of their images related to reviews or resta
 # Database Schema
 ![image](https://user-images.githubusercontent.com/107887726/226483021-d3667f09-26f8-4055-a624-b512c3e8613a.png)
 
+Wireframes
+![Landing page yelp](https://user-images.githubusercontent.com/107887726/226486796-c0476fcd-57a9-44d6-a7b7-87f9476ba769.png)
+![Yelp bottom of landing page](https://user-images.githubusercontent.com/107887726/226486835-88fb5261-d244-4975-87c3-6898d42ae4ed.png)
+![Signup page yelp](https://user-images.githubusercontent.com/107887726/226486847-df5ca493-edde-4c72-bbfb-a93e8ed1a7ab.png)
+![Log in Yelp](https://user-images.githubusercontent.com/107887726/226486865-17d16185-19d7-49c6-8770-aaac95e47a7c.png)
+![yelp location first half](https://user-images.githubusercontent.com/107887726/226486880-fe69145b-34cb-4ee1-a097-710e500a4382.png)
+![Yelp location bottom](https://user-images.githubusercontent.com/107887726/226486890-f5d4f040-7b8d-45da-8c5c-3cc45d73a109.png)
+
+
+
+
+
+
+
 
