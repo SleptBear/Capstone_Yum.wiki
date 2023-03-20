@@ -124,5 +124,7 @@ Any user will be able to view images uploaded by other when viewing /restaurant/
 While logged in, User can remove any of their images related to reviews or restaurants.
 - Upon successful removal, image will no longer be seen by any user.
 
+# Database Schema
+![image](https://user-images.githubusercontent.com/107887726/226483021-d3667f09-26f8-4055-a624-b512c3e8613a.png)
 
 
