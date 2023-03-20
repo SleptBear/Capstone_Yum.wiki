@@ -36,8 +36,9 @@ This Yelp clone is a website that allows users to search for restaurants, views 
   - filter businesses by location radius on map
 
 ## User Stories
-* Users can view business pages for individual businesses.
-
-Users can create a business that they own
-Business pages include basic information such as hours of operation, address, category, rating, number of reviews, phone number, images, and website link.
-Users can view reviews and ratings for individual businesses.
+* As an unregistered User, I want to be able to signup and make a new account by filling out form.
+* * While on /signup page:
+* * * I will be able to enter my name, email, password into form.
+* * * I would like to be logged in upon successful completion of form.
+* *  Invalid data on signup form
+* * * I would like to be informed of my errors on form and allowed to try again.
