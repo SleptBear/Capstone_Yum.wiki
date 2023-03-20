@@ -34,3 +34,10 @@ This Yelp clone is a website that allows users to search for restaurants, views 
   - Users can leave mark/comment of other users reviews as funny, cool, or useful.
   - View restaurants on Google-Maps API
   - filter businesses by location radius on map
+
+## User Stories
+* Users can view business pages for individual businesses.
+
+Users can create a business that they own
+Business pages include basic information such as hours of operation, address, category, rating, number of reviews, phone number, images, and website link.
+Users can view reviews and ratings for individual businesses.
