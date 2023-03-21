@@ -103,12 +103,12 @@ While logged in, User can remove their past reviews/ratings on any location
 - User can perform delete action on /restaurant/:id page or (bonus) user management page
 - Review will no longer be displayed to any user and locations rating will reflect change
 
-### Bookmarks CRD
-While logged in, User can bookmark their favorite restaurants on the store page
+## Bookmarks 
+### While logged in, User can bookmark their favorite restaurants on the store page
 - User can view their bookmarks on profile page
 - User can delete their bookmark from both store page or profile page
-### Messaging CRD
-While logged in, User can send direct messages to store owners
+## Messaging 
+### While logged in, User can send direct messages to store owners
 - message can be created from storage page send message prompt
 - messages can be viewed/deleted from messages page unique to user
 
