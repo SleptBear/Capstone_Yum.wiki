@@ -19,21 +19,21 @@ This Yelp clone is a website that allows users to search for restaurants, views 
   - Logged-in Users can leave ratings and reviews for restaurant they do not own
   - Reviews can be made with or without images
   - All users can views reviews and ratings for each restaurant
-
-4. Search / Filters - CRD
-  - User can search for any restaurant by specific filters(name, rating, category, and a price range)
-  - Search can also be filtered by categories specified above.
-
-5. Images - CRD
-  - Logged-in Users can upload images for specific restaurants
-  - Users can view images uploaded  by other users for locations and profiles.
-  - Logged-in Users can remove their own images.
+4. Messaging - CRD
+  - Users can send messages to other users/owners or restaurant
+  - Messages can be viewed on messages page unique to each logged in user
+  - Users can delete messages on message page.
+5. User Favorites - CRD
+  - Page created upon user creation
+  - user page can be viewed and navigated to from navbar profile button
+  - user can 
 
 6. Bonus Features
   - Profile/User page to display own reviews and ratings
   - Users can leave mark/comment of other users reviews as funny, cool, or useful.
   - View restaurants on Google-Maps API
   - filter businesses by location radius on map
+  - User can search for any restaurant by specific filters(name, rating, category, and a price range)
 
 # User Stories
 
@@ -125,7 +125,7 @@ While logged in, User can remove any of their images related to reviews or resta
 - Upon successful removal, image will no longer be seen by any user.
 
 # Database Schema
-![image](https://user-images.githubusercontent.com/107887726/226483021-d3667f09-26f8-4055-a624-b512c3e8613a.png)
+![image](https://user-images.githubusercontent.com/107887726/226687633-ec710575-9aca-4cc8-8a8c-fe11f4ece531.png)
 
 Wireframes
 ![Landing page yelp](https://user-images.githubusercontent.com/107887726/226486796-c0476fcd-57a9-44d6-a7b7-87f9476ba769.png)
