@@ -24,9 +24,9 @@ This Yelp clone is a website that allows users to search for restaurants, views 
   - Messages can be viewed on messages page unique to each logged in user
   - Users can delete messages on message page.
 5. User Favorites - CRD
-  - Page created upon user creation
+  - Favorites/Bookmark tag can be created and placed on a locations page via bookmark button.
   - user page can be viewed and navigated to from navbar profile button
-  - user can 
+  - user can remove their favorites from either favorites button on store page on inside their own profile page
 
 6. Bonus Features
   - Profile/User page to display own reviews and ratings
