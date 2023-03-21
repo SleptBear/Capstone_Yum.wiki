@@ -134,7 +134,7 @@ Wireframes
 ![Log in Yelp](https://user-images.githubusercontent.com/107887726/226486865-17d16185-19d7-49c6-8770-aaac95e47a7c.png)
 ![yelp location first half](https://user-images.githubusercontent.com/107887726/226486880-fe69145b-34cb-4ee1-a097-710e500a4382.png)
 ![Yelp location bottom](https://user-images.githubusercontent.com/107887726/226486890-f5d4f040-7b8d-45da-8c5c-3cc45d73a109.png)
-![Yelp profile page](https://user-images.githubusercontent.com/107887726/226689616-1d878213-cf72-4f9b-962f-186439e72fb9.png)
+![Yelp profile page (2)](https://user-images.githubusercontent.com/107887726/226689895-5a6f72f2-4b03-4972-860d-6789a295024a.jpg)
 ![Yelp msg page](https://user-images.githubusercontent.com/107887726/226689195-3291d469-a72b-4b00-9dd9-5fe43c71f660.png)
 
 
