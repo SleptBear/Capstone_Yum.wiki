@@ -1,4 +1,3 @@
-## Wireframes
 ![Landing page yelp](https://user-images.githubusercontent.com/107887726/226486796-c0476fcd-57a9-44d6-a7b7-87f9476ba769.png)
 ![Yelp bottom of landing page](https://user-images.githubusercontent.com/107887726/226486835-88fb5261-d244-4975-87c3-6898d42ae4ed.png)
 ![Signup page yelp](https://user-images.githubusercontent.com/107887726/226486847-df5ca493-edde-4c72-bbfb-a93e8ed1a7ab.png)
