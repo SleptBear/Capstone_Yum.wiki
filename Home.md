@@ -1,5 +1,9 @@
 # Welcome to the Yum! wiki!
 
-## Use side bar to navigate to specific areas of interest.
+# [Database Schema](https://github.com/SleptBear/Capstone_Yum/wiki/DB-Schema)
 
-#[Database Schema](https://github.com/SleptBear/Capstone_Yum/wiki/DB-Schema)
+# [Features List](https://github.com/SleptBear/Capstone_Yum/wiki/Features-List)
+
+# [User Stories](https://github.com/SleptBear/Capstone_Yum/wiki/User-Stories)
+
+# [Wire Frame](https://github.com/SleptBear/Capstone_Yum/wiki/Wire-Frame)
